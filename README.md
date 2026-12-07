@@ -9,3 +9,6 @@ __I will most likely release more stuff of gilla;__
 
 
 **_give me suggestions on what else should I do with gilla_**
+
+
+###### If you got any questions, or you want to send a suggestion you can contact me on discord at: _.bunnytheeternal_

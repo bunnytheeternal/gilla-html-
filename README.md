@@ -1,0 +1,11 @@
+# This is the gilla.html It has everything in It, edit It how you would like, skid It, host your own website based of this one I don't care, Its up to you.
+
+
+__I will most likely release more stuff of gilla;__
+
++ modded apks 
++ dumps
++ possible even he project if I stop gatekeeping
+
+
+**_give me suggestions on what else should I do with gilla_**

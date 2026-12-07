@@ -1,4 +1,4 @@
-# This is the gilla.html It has everything in It, edit It how you would like, skid It, host your own website based of this one I don't care, Its up to you.
+# This is the gilla website's full code It has everything in It, edit It how you would like, skid It, host your own website based of this one I don't care, Its up to you.
 
 
 __I will most likely release more stuff of gilla;__

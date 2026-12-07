@@ -5,7 +5,7 @@ __I will most likely release more stuff of gilla;__
 
 + modded apks 
 + dumps
-+ possible even he project if I stop gatekeeping
++ possible even the unity project if I stop gatekeeping
 
 
 **_give me suggestions on what else should I do with gilla_**
